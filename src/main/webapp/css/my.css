@@ -1,0 +1,141 @@
+/* Estilos generales para la tabla */
+/* ===== Estilos generales ===== */
+body {
+    background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+    font-family: "Press Start 2P", monospace; /* fuente gamer */
+    color: #eee;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ===== Títulos ===== */
+h1, h2, h3 {
+    color: #00ffea;
+    text-shadow: 0 0 10px #00ffea, 0 0 20px #00ffea;
+    animation: flicker 2s infinite alternate;
+}
+
+/* ===== Tabla ===== */
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: rgba(0, 0, 0, 0.6);
+    border: 2px solid #00ffea;
+    box-shadow: 0 0 15px #00ffea;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #00ffea;
+}
+
+th {
+    background: #0f3460;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* ===== Botones de paginación ===== */
+#pagination button {
+    background: #0f3460;
+    color: #00ffea;
+    border: 2px solid #00ffea;
+    margin: 5px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-family: inherit;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+#pagination button:hover {
+    background: #00ffea;
+    color: #0f0f1a;
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #00ffea;
+}
+
+/* Activo (página actual) */
+#pagination button.active-page {
+    background: #00ffea;
+    color: #0f0f1a;
+    font-weight: bold;
+    box-shadow: 0 0 10px #00ffea, 0 0 20px #00ffea inset;
+}
+
+
+/* ===== Formulario ===== */
+form {
+    margin-top: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    display: inline-block;
+    border-radius: 10px;
+    border: 2px solid #00ffea;
+    box-shadow: 0 0 20px #00ffea;
+    animation: pulse 3s infinite alternate;
+}
+
+input, select {
+    background: #1a1a2e;
+    color: #00ffea;
+    border: 1px solid #00ffea;
+    padding: 5px;
+    margin: 5px 0;
+    border-radius: 4px;
+    width: 200px;
+}
+
+button[type="submit"] {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #00ffea;
+    color: #0f0f1a;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s ease-in-out;
+}
+
+button[type="submit"]:hover {
+    background: #0f3460;
+    color: #00ffea;
+    box-shadow: 0 0 15px #00ffea;
+    transform: scale(1.1);
+}
+
+/* ===== Animaciones ===== */
+@keyframes flicker {
+    0% { opacity: 1; }
+    50% { opacity: 0.8; }
+    100% { opacity: 1; }
+}
+
+@keyframes pulse {
+    from { box-shadow: 0 0 10px #00ffea; }
+    to { box-shadow: 0 0 30px #00ffea; }
+}
+
+/* ===== Scroll estilo gamer ===== */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f0f1a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00ffea;
+    border-radius: 5px;
+}
+

@@ -1,12 +1,105 @@
 <html>
 <head>
     <title>RPG</title>
-    <script src=https://code.jquery.com/jquery-3.6.0.min.js></script>
-    <link href="/css/my.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link href="css/my.css" rel="stylesheet">
 </head>
-<body>
-<h1>RPG admin panel</h1>
-<h2>Accounts list:</h2>
 
+<body>
+    <h1>RPG admin panel</h1>
+    <h2>Accounts list:</h2>
+
+    <!-- selector de cantidad por página -->
+    <div>
+        <label for="pageSizeSelect">Count per page: </label>
+        <select id="pageSizeSelect">
+            <option value="5" selected>5</option>
+            <option value="10">10</option>
+            <option value="20">20</option>
+        </select>
+    </div>
+
+    <!-- tabla de jugadores -->
+    <table id="playersTable">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Title</th>
+                <th>Race</th>
+                <th>Profession</th>
+                <th>Level</th>
+                <th>Birthday</th>
+                <th>Banned</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- aquí se inyectan los jugadores -->
+        </tbody>
+    </table>
+
+    <!-- paginación -->
+    <div id="pagination"></div>
+
+    <hr>
+    <h3>Create new account</h3>
+
+    <!-- formulario para crear jugador -->
+    <form id="createPlayerForm">
+        <label>Name:
+            <input type="text" id="nameInput" maxlength="12" required>
+        </label><br><br>
+
+        <label>Title:
+            <input type="text" id="titleInput" maxlength="30" required>
+        </label><br><br>
+
+        <label>Race:
+            <select id="raceInput" required>
+                <option value="">--Select--</option>
+                <option value="HUMAN">HUMAN</option>
+                <option value="DWARF">DWARF</option>
+                <option value="ELF">ELF</option>
+                <option value="GIANT">GIANT</option>
+                <option value="ORC">ORC</option>
+                <option value="TROLL">TROLL</option>
+                <option value="HOBBIT">HOBBIT</option>
+            </select>
+        </label><br><br>
+
+        <label>Profession:
+            <select id="professionInput" required>
+                <option value="">--Select--</option>
+                <option value="WARRIOR">WARRIOR</option>
+                <option value="ROGUE">ROGUE</option>
+                <option value="SORCERER">SORCERER</option>
+                <option value="CLERIC">CLERIC</option>
+                <option value="PALADIN">PALADIN</option>
+                <option value="NAZGUL">NAZGUL</option>
+                <option value="WARLOCK">WARLOCK</option>
+                <option value="DRUID">DRUID</option>
+            </select>
+        </label><br><br>
+
+        <label>Level:
+            <input type="number" id="levelInput" min="0" max="100" required>
+        </label><br><br>
+
+        <label>Birthday:
+            <input type="date" id="birthdayInput" required>
+        </label><br><br>
+
+        <label>Banned:
+            <select id="bannedInput">
+                <option value="false">False</option>
+                <option value="true">True</option>
+            </select>
+        </label><br><br>
+
+        <button type="submit">Create player</button>
+    </form>
+
+    <script src="js/my.js"></script>
 </body>
 </html>
